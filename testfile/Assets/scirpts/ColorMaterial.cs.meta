@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 025a608c221e0184d93947d737f3904b
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - cubeRenderer: {instanceID: 0}
+  - yellowMat: {fileID: 2100000, guid: 55aa64d611fb4dd448c6eac2707d36f1, type: 2}
+  - sphereRenderer: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
